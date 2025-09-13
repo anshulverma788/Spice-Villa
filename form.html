@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .order-section {
+            background-color: #1a1a1a;
+            color: #fff;
+            padding: 50px 20px;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .order-heading {
+            text-align: center;
+            color: #ff6b5c;
+            font-size: 2rem;
+            margin-bottom: 30px;
+        }
+
+        .order-form {
+            max-width: 600px;
+            margin: auto;
+            background-color: #2b2b2b;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(255, 107, 92, 0.2);
+        }
+
+        .order-form label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        .order-form input,
+        .order-form textarea,
+        .order-form select {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border: none;
+            border-radius: 10px;
+            background-color: #1f1f1f;
+            color: #fff;
+            font-size: 1rem;
+        }
+
+        .order-form button {
+            width: 100%;
+            background-color: #ff6b5c;
+            border: none;
+            color: white;
+            padding: 15px;
+            font-size: 1rem;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .order-form button:hover {
+            background-color: #ff3e2e;
+        }
+    </style>
+</head>
+
+<body>
+    <section id="order" class="order-section">
+        <h2 class="order-heading">Order Your Favorite Dish</h2>
+
+        <form id="foodOrderForm" class="order-form">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required />
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" required />
+
+            <label for="address">Delivery Address</label>
+            <textarea id="address" name="address" rows="3" required></textarea>
+
+            <label for="dish">Select Dish</label>
+            <select id="dish" name="dish" required>
+                <option value="">-- Choose a Dish --</option>
+                <option value="Siddu">Siddu</option>
+                <option value="Chha Gosht">Chha Gosht</option>
+                <option value="Madra">Madra</option>
+                <option value="Dham Thali">Dham Thali</option>
+                <option value="Tudkiya Bhath">Tudkiya Bhath</option>
+                <option value="Bhey (Lotus Stem)">Bhey (Lotus Stem)</option>
+                <option value="Aktori">Aktori</option>
+                <option value="Kullu Trout Fish">Kullu Trout Fish</option>
+                <option value="Mittha">Mittha</option>
+                <option value="Babru">Babru</option>
+
+                <option value="Butter Chicken">Butter Chicken</option>
+                <option value="Chole Bhature">Chole Bhature</option>
+                <option value="Sarson ka Saag & Makki di Roti">Sarson ka Saag & Makki di Roti</option>
+                <option value="Amritsari Kulcha">Amritsari Kulcha</option>
+                <option value="Dal Makhani">Dal Makhani</option>
+                <option value="Tandoori Chicken">Tandoori Chicken</option>
+                <option value="Paneer Tikka">Paneer Tikka</option>
+                <option value="Lassi">Lassi</option>
+                <option value="Pinni">Pinni</option>
+                <option value="Aloo Paratha">Aloo Paratha</option>
+
+                <option value="Dal Baati Churma">Dal Baati Churma</option>
+                <option value="Gatte ki Sabzi">Gatte ki Sabzi</option>
+                <option value="Laal Maas">Laal Maas</option>
+                <option value="Ker Sangri">Ker Sangri</option>
+                <option value="Pyaaz Ki Kachori">Pyaaz Ki Kachori</option>
+                <option value="Ghevar">Ghevar</option>
+                <option value="Mohan Thaal">Mohan Thaal</option>
+                <option value="Mirchi Bada">Mirchi Bada</option>
+                <option value="Bajre ki Roti with Lehsun Chutney">Bajre ki Roti with Lehsun Chutney</option>
+                <option value="Kalakand">Kalakand</option>
+
+                <option value="Vada Pav">Vada Pav</option>
+                <option value="Pav Bhaji">Pav Bhaji</option>
+                <option value="Misal Pav">Misal Pav</option>
+                <option value="Puran Poli">Puran Poli</option>
+                <option value="Bhelpuri">Bhelpuri</option>
+                <option value="Modak">Modak</option>
+                <option value="Kothimbir Vadi">Kothimbir Vadi</option>
+                <option value="Shrikhand">Shrikhand</option>
+                <option value="Solkadhi">Solkadhi</option>
+                <option value="Bombil Fry">Bombil Fry</option>
+
+                <option value="Dhokla">Dhokla</option>
+                <option value="Undhiyu">Undhiyu</option>
+                <option value="Thepla">Thepla</option>
+                <option value="Fafda-Jalebi">Fafda-Jalebi</option>
+                <option value="Khandvi">Khandvi</option>
+                <option value="Handvo">Handvo</option>
+                <option value="Dabeli">Dabeli</option>
+                <option value="Gathiya">Gathiya</option>
+                <option value="Basundi">Basundi</option>
+                <option value="Gujarati Kadhi">Gujarati Kadhi</option>
+
+                <option value="Dosa">Dosa</option>
+                <option value="Idli Sambar">Idli Sambar</option>
+                <option value="Pongal">Pongal</option>
+                <option value="Chettinad Chicken">Chettinad Chicken</option>
+                <option value="Medu Vada">Medu Vada</option>
+                <option value="Rasam">Rasam</option>
+                <option value="Kothu Parotta">Kothu Parotta</option>
+                <option value="Payasam">Payasam</option>
+                <option value="Sambar Rice">Sambar Rice</option>
+                <option value="Filter Coffee">Filter Coffee</option>
+
+                <option value="Appam with Stew">Appam with Stew</option>
+                <option value="Puttu and Kadala Curry">Puttu and Kadala Curry</option>
+                <option value="Kerala Prawn Curry">Kerala Prawn Curry</option>
+                <option value="Malabar Biryani">Malabar Biryani</option>
+                <option value="Idiyappam">Idiyappam</option>
+                <option value="Avial">Avial</option>
+                <option value="Pazham Pori">Pazham Pori</option>
+                <option value="Fish Molee">Fish Molee</option>
+                <option value="Thoran">Thoran</option>
+                <option value="Palada Payasam">Palada Payasam</option>
+
+                <option value="Macher Jhol (Fish Curry)">Macher Jhol (Fish Curry)</option>
+                <option value="Rasgulla">Rasgulla</option>
+                <option value="Mishti Doi">Mishti Doi</option>
+                <option value="Luchi Alur Dom">Luchi Alur Dom</option>
+                <option value="Kathi Roll">Kathi Roll</option>
+                <option value="Shorshe Ilish">Shorshe Ilish</option>
+                <option value="Chingri Malai Curry">Chingri Malai Curry</option>
+                <option value="Sandesh">Sandesh</option>
+                <option value="Shukto">Shukto</option>
+                <option value="Ghugni">Ghugni</option>
+
+                <option value="Litti Chokha">Litti Chokha</option>
+                <option value="Thekua">Thekua</option>
+                <option value="Sattu Paratha">Sattu Paratha</option>
+                <option value="Khaja">Khaja</option>
+                <option value="Dal Pitha">Dal Pitha</option>
+                <option value="Malpua">Malpua</option>
+                <option value="Kadhi Badi">Kadhi Badi</option>
+                <option value="Chandrakala">Chandrakala</option>
+                <option value="Balushahi">Balushahi</option>
+                <option value="Laung-Latika">Laung-Latika</option>
+
+                <option value="Masor Tenga">Masor Tenga</option>
+                <option value="Aloo Pitika">Aloo Pitika</option>
+                <option value="Khar">Khar</option>
+                <option value="Duck Meat Curry">Duck Meat Curry</option>
+                <option value="Pitha">Pitha</option>
+                <option value="Xaak aru Bhaji (Leafy Greens)">Xaak aru Bhaji (Leafy Greens)</option>
+                <option value="Baanhgajor Lagot Kukura (Chicken with Bamboo Shoot)">Baanhgajor Lagot Kukura (Chicken
+                    with Bamboo Shoot)</option>
+                <option value="Komolar Kheer">Komolar Kheer</option>
+                <option value="Ou Tenga Maas (Fish with Elephant Apple)">Ou Tenga Maas (Fish with Elephant Apple)
+                </option>
+                <option value="Til Laru">Til Laru</option>
+
+                <option value="Rogan Josh">Rogan Josh</option>
+                <option value="Yakhni">Yakhni</option>
+                <option value="Dum Aloo">Dum Aloo</option>
+                <option value="Gushtaba">Gushtaba</option>
+                <option value="Tabak Maaz">Tabak Maaz</option>
+                <option value="Kashmiri Pulao">Kashmiri Pulao</option>
+                <option value="Nadru Yakhni (Lotus Stem)">Nadru Yakhni (Lotus Stem)</option>
+                <option value="Sheer Chai">Sheer Chai</option>
+                <option value="Kahwa">Kahwa</option>
+                <option value="Shufta">Shufta</option>
+
+                <option value="Goan Fish Curry">Goan Fish Curry</option>
+                <option value="Bebinca">Bebinca</option>
+                <option value="Pork Vindaloo">Pork Vindaloo</option>
+                <option value="Chicken Xacuti">Chicken Xacuti</option>
+                <option value="Prawn Balchão">Prawn Balchão</option>
+                <option value="Sannas">Sannas</option>
+                <option value="Serradura">Serradura</option>
+                <option value="Dodol">Dodol</option>
+                <option value="Goan Sausage">Goan Sausage</option>
+            </select>
+
+            <label for="quantity">Quantity</label>
+            <input type="number" id="quantity" name="quantity" min="1" value="1" required />
+
+            <label for="payment">Payment Method</label>
+            <select id="payment" name="payment" required>
+                <option value="cod">Cash on Delivery</option>
+                <option value="upi">UPI</option>
+                <option value="card">Credit/Debit Card</option>
+            </select>
+
+            <button type="submit">Place Order</button>
+        </form>
+    </section>
+    <script>
+        document.getElementById("foodOrderForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            const name = document.getElementById("name").value;
+            const dish = document.getElementById("dish").value;
+            const quantity = document.getElementById("quantity").value;
+
+            alert(`Thank you, ${name}!\nYou have ordered ${quantity} x ${dish}.\nWe will deliver it soon!`)
+            this.reset();
+        });
+    </script>
+</body>
+
+</html>
